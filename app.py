@@ -22,7 +22,7 @@ def carica_modello_ia():
 
 @st.cache_data(ttl=600, show_spinner=False)
 def cerca_su_jamendo(client_id, limite=50):
-        url = "https://api." + "https://jamendo.com"
+        url = "https" + "://api." + "jamendo" + ".com/v3.0/tracks/"
     parametri = {
         "client_id": client_id,
         "format": "json",
